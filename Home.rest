@@ -1,0 +1,14 @@
+Welcome to the HacktoWiz wiki!
+Hiii everyone here is starting tutorial to learn java.
+It's a basic program to any word in java.You need to save class name and code name same with .java extention and starting letter capital.
+
+
+Class Name
+{
+  public static void main(String arg[]
+   {
+   System.out.println("Hello World");
+    }
+    
+}
+}
